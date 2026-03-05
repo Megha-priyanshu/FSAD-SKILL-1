@@ -1,0 +1,7 @@
+
+Git Steps:
+1. git init
+2. git add .
+3. git commit -m "first commit"
+4. git branch feature-update
+5. git branch bug-fix
